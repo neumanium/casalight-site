@@ -1,6 +1,51 @@
-:root{--bg:#f6f1ea;--fg:#2b2420;--muted:#6b5f57;--accent:#b8741a;--card:#fffaf3;--line:#e4d9cc}
-@media (prefers-color-scheme:dark){:root{--bg:#1f1a17;--fg:#f3ebe1;--muted:#b3a698;--accent:#e8a341;--card:#2a2420;--line:#3b332d}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
-main{max-width:720px;margin:0 auto;padding:48px 20px 80px}h1{font-size:2rem;line-height:1.2;margin:0 0 8px}h2{font-size:1.2rem;margin:36px 0 8px}
-p,li{color:var(--fg)}.muted{color:var(--muted)}a{color:var(--accent)}nav{margin-bottom:40px;font-weight:600}nav a{margin-right:18px;text-decoration:none}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:20px 0}footer{margin-top:56px;font-size:.9rem;color:var(--muted)}
+/* CasaLight site: the app's navy and amber theme (core Tokens.kt, Palette.Warm). Dark in every colour scheme, like the app. */
+:root{
+  --bg-top:#1B2940;--bg-mid:#111B2D;--bg-bottom:#0A1120;
+  --glow:rgba(184,90,24,.9);--glow-blue:rgba(20,80,176,.28);
+  --glass:rgba(140,163,199,.12);--glass-strong:rgba(140,163,199,.2);--edge:rgba(255,255,255,.12);
+  --fg:#FFFFFF;--fg-2:rgba(255,255,255,.82);--muted:rgba(255,255,255,.66);
+  --accent:#F5AC45;--accent-text:#F8CB85;--on-accent:#2F1A00;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{
+  min-height:100%;background-color:var(--bg-bottom);
+  background-image:
+    radial-gradient(min(900px,110vw) 620px at 100% 0,var(--glow) 0%,rgba(184,90,24,.35) 35%,rgba(184,90,24,0) 70%),
+    radial-gradient(min(800px,100vw) 560px at 0 100%,var(--glow-blue) 0%,rgba(20,80,176,0) 70%),
+    linear-gradient(180deg,var(--bg-top) 0,var(--bg-mid) 900px,var(--bg-bottom) 100%);
+}
+body{
+  margin:0;color:var(--fg);background:transparent;
+  font:17px/1.65 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+main{max-width:760px;margin:0 auto;padding:28px 16px 80px}
+@media (min-width:600px){main{padding:40px 24px 96px}}
+nav{
+  display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-bottom:48px;padding:8px;
+  background:var(--glass);border:1px solid var(--edge);border-radius:999px;
+  -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);font-weight:600;font-size:.95rem;
+}
+nav a{color:var(--fg-2);text-decoration:none;padding:6px 14px;border-radius:999px;transition:background .15s,color .15s}
+nav a:hover{background:var(--glass-strong);color:var(--fg)}
+nav a.brand{display:inline-flex;align-items:center;gap:10px;color:var(--fg);font-weight:700;margin-right:auto;padding-left:6px}
+nav a.brand img{border-radius:7px;display:block}
+.hero-icon{display:block;width:96px;height:96px;border-radius:22px;margin:0 0 24px;box-shadow:0 12px 40px rgba(248,146,26,.28),0 0 0 1px var(--edge)}
+h1{font-size:clamp(2.2rem,7vw,3.2rem);font-weight:800;line-height:1.1;letter-spacing:-.02em;margin:0 0 12px}
+h2{font-size:1.25rem;font-weight:700;letter-spacing:-.01em;margin:44px 0 10px}
+p,li{color:var(--fg-2)}
+strong{color:var(--fg);font-weight:600}
+.muted{color:var(--muted);font-size:1.08rem}
+a{color:var(--accent-text);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--accent)}
+ul{padding-left:1.2em}
+li{margin:4px 0}
+li::marker{color:var(--accent)}
+code{font:.9em ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--glass-strong);border:1px solid var(--edge);border-radius:6px;padding:1px 6px;overflow-wrap:anywhere}
+.card{
+  background:var(--glass);border:1px solid var(--edge);border-radius:24px;padding:22px 22px;margin:28px 0;
+  -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 20px 50px rgba(0,0,0,.25);
+}
+.card p:first-child{margin-top:0}.card p:last-child{margin-bottom:0}
+footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--edge);font-size:.88rem;color:var(--muted)}
