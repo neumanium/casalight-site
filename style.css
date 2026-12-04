@@ -49,3 +49,4 @@ code{font:.9em ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--glas
 }
 .card p:first-child{margin-top:0}.card p:last-child{margin-bottom:0}
 footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--edge);font-size:.88rem;color:var(--muted)}
+.store{margin:24px 0 0}.store a{display:inline-block;border-radius:11px;transition:transform .15s}.store a:hover{transform:scale(1.03)}.store img{display:block}
