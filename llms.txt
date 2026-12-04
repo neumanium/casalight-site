@@ -1,0 +1,31 @@
+# CasaLight
+
+> CasaLight is a native iPhone and iPad app for controlling a Home Assistant smart home. You sign in to your own Home Assistant and your rooms, lights, shutters, climate, TVs, cameras and locks appear as simple tiles you can tap, hold and slide. It is free on the App Store.
+
+## Facts
+
+- What it is: a third-party client app for Home Assistant, an alternative way to see and control the home next to Home Assistant's own app and dashboards. It does not replace Home Assistant; it needs a Home Assistant server you already run.
+- Platforms: iPhone and iPad (iOS and iPadOS 26 or later). Built with native SwiftUI, with a layout made for iPad as well as iPhone.
+- Requires: Home Assistant 2024.4 or newer, reachable on the local network or through your own remote address (a remote address must use https).
+- Price: free to download.
+- Try without Home Assistant: the first screen offers a demo home.
+- Download: https://apps.apple.com/app/casalight/id6837806067
+- Website: https://casalight.app/
+- Independent: CasaLight is not affiliated with, endorsed by or sponsored by Home Assistant or the Open Home Foundation.
+
+## What it does
+
+- Home: your favorites, and what is on right now.
+- Rooms and categories: every device laid out as tiles, by room or by kind.
+- Lights, shutters and covers, climate, fans, locks, alarm panels, vacuums, sensors and routines, each with its own detail sheet.
+- TVs and media: a remote with a D-pad, a swipe pad, number keys and volume, for TVs such as Android TV, NVIDIA SHIELD and Apple TV that Home Assistant controls.
+- Cameras: live video.
+- Safety: Face ID before unlocking a door or opening the garage.
+- Setup: finds Home Assistant on the local network, or you type its address. What the app shows comes from Home Assistant; it does not need its own account.
+
+## Pages
+
+- [Home](https://casalight.app/): what the app is and what it needs
+- [Support](https://casalight.app/support): how to get help, and answers to common questions (finding Home Assistant, remote access, missing devices, signing out)
+- [Privacy policy](https://casalight.app/privacy): what data the app handles and who processes it
+- [Terms of use](https://casalight.app/terms)
