@@ -1,13 +1,15 @@
 # CasaLight
 
-> CasaLight is a native iPhone and iPad app for controlling a Home Assistant smart home. You sign in to your own Home Assistant and your rooms, lights, shutters, climate, TVs, cameras and locks appear as simple tiles you can tap, hold and slide. It is free on the App Store.
+> CasaLight is a native iPhone and iPad app for controlling a Home Assistant smart home. You sign in to your own Home Assistant and your rooms, lights, shutters, climate, TVs, cameras and locks appear as simple tiles you can tap, hold and slide. It is free on the App Store, with occasional ads that an optional Premium purchase removes.
 
 ## Facts
 
 - What it is: a third-party client app for Home Assistant, an alternative way to see and control the home next to Home Assistant's own app and dashboards. It does not replace Home Assistant; it needs a Home Assistant server you already run.
 - Platforms: iPhone and iPad (iOS and iPadOS 26 or later). Built with native SwiftUI, with a layout made for iPad as well as iPhone.
 - Requires: Home Assistant 2024.4 or newer, reachable on the local network or through your own remote address (a remote address must use https).
-- Price: free to download.
+- Price: free to download and to use, with every device control included. The free app shows an occasional full-screen ad, never while you are controlling a device, never in the demo home and not during the first day after installing.
+- Premium: an optional in-app purchase that removes the ads, with more Premium features to come. Sold as a monthly or yearly subscription or a one-time Lifetime purchase (US prices: $2.99 a month, $19.99 a year, $29.99 once; the App Store shows the price in your country).
+- A day without ads: instead of buying, you can watch one short video for 24 hours without ads.
 - Try without Home Assistant: the first screen offers a demo home.
 - Download: https://apps.apple.com/app/casalight/id6837806067
 - Website: https://casalight.app/
